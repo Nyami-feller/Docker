@@ -10,5 +10,3 @@ git branch -m old-branch new-branch # Создание ветки
 
 git switch                          # Сменить ветку
 
-
-
